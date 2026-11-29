@@ -88,22 +88,6 @@ src/
   posts/*.md         one file per blog article
 ```
 
-## Adding an article
-
-Create `src/posts/my-article.md`:
-
-```md
----
-title: Your article title
-category: Import guides
-date: 2026-12-01
-read: 6
-icon: route
-excerpt: Short summary shown on cards.
----
-
-Article text. Use ## for section headings.
-```
 
 ## Known limitations
 
